@@ -41,7 +41,7 @@ The model uses 76 distinct epochs from the [Tianwen-2 multispectral descent rehe
 
 When citing this independent model, include the repository, version v1.0.0 and the original image credit. The full download includes the model file hashes, coordinate conventions and attribution details.
 
-> Xia, T. & Liu, N. (2026). [*2016 HO₃ (469219 Kamoʻoalewa) — 3D Surface Model from Tianwen-2 Imagery*](https://github.com/liuniutao/2016HO3) (v1.0.0). EMWlab, Fudan University.
+> Xia, T., Liu, N., Xu, F., & Jin, Y.-Q. [*2016 HO₃ (469219 Kamoʻoalewa) — 3D Surface Model from Tianwen-2 Imagery*](https://github.com/liuniutao/2016HO3) (v1.0.0). EMWlab, Fudan University.
 
 
 **Produced by** [EMWlab, Fudan University](https://emwlab.fudan.edu.cn/)  
