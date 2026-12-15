@@ -43,7 +43,7 @@
 > Xia, T. & Liu, N. (2026). [*2016 HO₃ (469219 Kamoʻoalewa) — 3D Surface Model from Tianwen-2 Imagery*](https://github.com/liuniutao/2016HO3) (v1.0.0). EMWlab, Fudan University.
 
 **制作单位**　[EMWlab, Fudan University](https://emwlab.fudan.edu.cn/)  
-**制作人**　夏通（Tong Xia） · 柳钮滔（Niutao Liu）
+**制作人**　夏通（Tong Xia） · 柳钮滔（Niutao Liu） · 徐丰（Feng Xu） · 金亚秋（Yaqiu Jin）
 
 ## 团队贡献
 
