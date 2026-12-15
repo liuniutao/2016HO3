@@ -41,6 +41,20 @@ The model uses 76 distinct epochs from the [Tianwen-2 multispectral descent rehe
 
 When citing this independent model, include the repository, version v1.0.0 and the original image credit. The full download includes the model file hashes, coordinate conventions and attribution details.
 
+> Xia, T. & Liu, N. (2026). [*2016 HO₃ (469219 Kamoʻoalewa) — 3D Surface Model from Tianwen-2 Imagery*](https://github.com/liuniutao/2016HO3) (v1.0.0). EMWlab, Fudan University.
+
+
+**Produced by** [EMWlab, Fudan University](https://emwlab.fudan.edu.cn/)  
+**Model creators** Tong Xia and Niutao Liu
+
+## Team contributions
+
+- Reconstructed the surface of asteroid (469219) Kamoʻoalewa from 76 observations in Tianwen-2’s descent rehearsal video and mapped grayscale imagery onto the mesh.
+- Measured the principal dimensions, surface area and volume, and checked mesh topology, reprojection error and observational coverage.
+- Built the interactive viewer, rendered the rotating preview and exported GLB and PLY models.
+
+
+
 ## Limitations
 
 - Dimensions, area and volume are estimates. **3.38 cm is the median mesh edge length.** Effective resolving power and absolute 3D accuracy remain unverified.
