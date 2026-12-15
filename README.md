@@ -40,6 +40,16 @@
 本模型使用中国国家航天局天问二号任务的[多光谱相机下降演练视频](https://videosz.cas.cn/masvod/public/2026/12/05/20261205_1a2468c24b7_r36_1200k.mp4)。该视频由[中国科学院国家空间科学中心](https://nssc.cas.cn/xwdt2015/xwsd2015/202612/t20261205_8321823.html)于 2026 年 12 月 5 日发布，画幅为 810 × 810 像素，涵盖 76 个观测时刻。
 
 引用时请注明本仓库、模型版本 v1.0.0 和原始影像来源。完整压缩包附有文件校验值、坐标说明及引用信息。
+> Xia, T. & Liu, N. (2026). [*2016 HO₃ (469219 Kamoʻoalewa) — 3D Surface Model from Tianwen-2 Imagery*](https://github.com/liuniutao/2016HO3) (v1.0.0). EMWlab, Fudan University.
+
+**制作单位**　[EMWlab, Fudan University](https://emwlab.fudan.edu.cn/)  
+**制作人**　夏通（Tong Xia） · 柳钮滔（Niutao Liu）
+
+## 团队贡献
+
+- 利用天问二号下降演练视频中 76 个观测时刻的影像，重建小行星 (469219) Kamoʻoalewa 的三维表面并赋予灰度纹理。
+- 量测三轴尺寸、表面积和体积，检查网格拓扑、重投影误差和观测覆盖。
+- 制作交互式三维查看器和旋转动图，提供 GLB 与 PLY 模型。
 
 ## 使用限制
 
