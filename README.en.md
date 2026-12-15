@@ -45,14 +45,14 @@ When citing this independent model, include the repository, version v1.0.0 and t
 
 
 **Produced by** [EMWlab, Fudan University](https://emwlab.fudan.edu.cn/)  
-**Model creators** Tong Xia and Niutao Liu
+**Model creators** Tong Xia, Niutao Liu, Feng Xu and Yaqiu Jin
 
 ## Team contributions
 
 - Reconstructed the surface of asteroid (469219) Kamoʻoalewa from 76 observations in Tianwen-2’s descent rehearsal video and mapped grayscale imagery onto the mesh.
 - Measured the principal dimensions, surface area and volume, and checked mesh topology, reprojection error and observational coverage.
 - Built the interactive viewer, rendered the rotating preview and exported GLB and PLY models.
-
+- The team worked with OpenAI Codex to develop this model. 
 
 
 ## Limitations
